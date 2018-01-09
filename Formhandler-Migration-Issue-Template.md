@@ -9,7 +9,7 @@
 - **Subject:**
 - **Redirect:**
 
-### New Form information
+## New Form information
 
 ```html
 <form ... action="https://formhandlers.mercer.edu/" ... >
@@ -35,7 +35,7 @@ Remove unused fields below.
 <input type="hidden" name="*replyto" value="">
 ```
 
-### Tasks
+## Tasks
 
 - [ ] Update form action attribute
 - [ ] Add hidden fields
