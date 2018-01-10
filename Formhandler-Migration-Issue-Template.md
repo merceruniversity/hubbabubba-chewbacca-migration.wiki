@@ -21,7 +21,7 @@ Remove unused fields below.
 
 ```html
 <!-- Testing -->
-<input type="hidden" name="*debug" value="false">
+<input type="hidden" name="*debug" value="">
 <!-- Required -->
 <input type="hidden" name="*to" value="">
 <!-- Recommended -->
